@@ -2,7 +2,7 @@
 - [x] Timeline View
 - [x] Add New Stage
 - [ ] Undo/Redo
-- [ ] Edit Skip Logic
+- [x] Edit Skip Logic
 - [ ] Edit Stage
   - [ ] ...?
 - [ ] Load protocol
