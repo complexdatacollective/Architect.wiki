@@ -14,7 +14,7 @@ import MyComponent from './components/MyComponent';
 const () => (<MyComponent />);
 ```
 
-Another pattern that makes sense here is to make collections of components:
+Another pattern that fits this nested structure is to make collections of components:
 
 ```
 |- MyCollection/
