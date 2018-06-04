@@ -1,3 +1,5 @@
-- [ ] Can I edit an existing stage?
-- [ ] Can I create a new stage?
-- [ ] Can I open this protocol in Network Canvas?
+- [ ] Can I edit an existing stage of this type?
+- [ ] Can I create a new stage of this type?
+- [ ] Can I open the resulting protocol in Network Canvas?
+  - [ ] Can I still open the protocol if I omit all parameters that are _not_ marked as required?
+  - [ ] Do all parameters with default values get correctly set?
