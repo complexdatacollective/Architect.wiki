@@ -1,0 +1,3 @@
+- [ ] Can I edit an existing stage?
+- [ ] Can I create a new stage?
+- [ ] Can I open this protocol in Network Canvas?
